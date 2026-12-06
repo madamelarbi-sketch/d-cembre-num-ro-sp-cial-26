@@ -1,0 +1,15 @@
+CRYPTOMAG – publication GitHub Pages
+
+Contenu :
+- index.html : lecteur de magazine à feuilleter
+- page-01.jpg à page-17.jpg : pages du numéro
+
+Publication :
+1. Ouvrir le dépôt GitHub CRYPTOMAG-1.
+2. Cliquer sur Add file > Upload files.
+3. Déposer index.html et les 17 fichiers JPG à la racine du dépôt (pas dans un sous-dossier).
+4. Cliquer sur Commit changes.
+5. Attendre la mise à jour GitHub Pages puis ouvrir :
+   https://madamelarbi-sketch.github.io/CRYPTOMAG-1/
+
+Important : les noms page-01.jpg à page-17.jpg doivent rester inchangés et les images doivent être au même niveau que index.html.
